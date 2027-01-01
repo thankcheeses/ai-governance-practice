@@ -295,6 +295,11 @@ Framework and organization names belong to their respective owners.</sub>
 </div>
 
 
+
+## Healthcare AI regulatory coverage
+
+[U.S. healthcare AI and voice-agent regulatory register (January 1, 2027)](https://github.com/NHID-Clinical/NHID-Clinical/blob/main/docs/2027-us-healthcare-voice-ai-regulatory-watch.md) — clinical decision support, payer utilization review, patient-facing voice communications, mental-health AI, HIPAA and CMS milestones, with Pennsylvania bill status clearly separated from enacted law.
+
 ## 2027 regulatory updates
 
 [U.S. AI Regulatory Watch (2027) — a scenario-training reference for applying new AI laws.](https://thankcheeses.github.io/ai-governance-practice/2027-us-ai-regulatory-watch.html)
