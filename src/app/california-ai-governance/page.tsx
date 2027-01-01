@@ -61,9 +61,15 @@ const topics = [
   },
   {
     heading: "Independent AI verification and auditors: SB 813 and AB 1405",
-    status: "Enacted September 2026; AB 1405 takes effect January 1, 2027",
-    body: "SB 813 establishes a framework for independent verification organizations to assess AI systems or models against applicable state requirements. AB 1405 establishes a state registration process and standards for AI auditors, including independence, transparency and reporting requirements. These measures do not mean every internal AI review is automatically a regulated audit.",
+    status: "Enacted September 2026; implementation is still being built",
+    body: "SB 813 directs the Government Operations Agency to develop designation procedures and criteria for independent verification organizations, with specified agency actions due by January 1, 2028. AB 1405 establishes a state framework for AI auditor registration and standards. Distinguish enacted statutory frameworks from agency implementation and actual registration availability. These measures do not mean every internal AI review is automatically a regulated audit.",
     practice: "Separate internal control testing, independent verification and statutory audit obligations. Assess auditor competence and independence, preserve workpapers and evidence, define scope and criteria, and document conflicts of interest.",
+  },
+  {
+    heading: "Customer-service chatbot disclosure: AB 1609",
+    status: "Reported effective January 1, 2027; verify chaptered text and thresholds",
+    body: "A 2026 legal analysis reports that AB 1609 requires covered large businesses’ customer-service chatbots to disclose that they are not human and offer access to a human agent. Applicability depends on the chaptered text, business-size threshold, covered service and exceptions. Do not generalize this to every AI voice agent or every business.",
+    practice: "Inventory customer-service chatbot touchpoints, determine whether the business and service are covered, test the disclosure and human-agent route, and retain versioned evidence of the user journey.",
   },
   {
     heading: "Social media and minors: SB 976 and 2026 child-safety measures",
