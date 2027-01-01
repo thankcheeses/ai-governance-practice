@@ -293,3 +293,8 @@ AI Governance Practice is an independent educational project.<br />
 Framework and organization names belong to their respective owners.</sub>
 
 </div>
+
+
+## 2027 regulatory updates
+
+[U.S. AI Regulatory Watch (2027) — a scenario-training reference for applying new AI laws.](https://thankcheeses.github.io/ai-governance-practice/2027-us-ai-regulatory-watch.html)
