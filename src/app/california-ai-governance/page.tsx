@@ -107,6 +107,7 @@ export default function CaliforniaAIGovernancePage() {
           current court orders. Always verify the operative text before making
           a compliance decision.
         </p>
+        <p className="mt-4 text-sm"><Link href="/2027-us-ai-regulatory-watch.html" className="font-semibold underline underline-offset-4">Open the wider 2027 U.S. AI law watch, including healthcare payer and synthetic-media laws →</Link></p>
       </header>
 
       <section className="mt-10" aria-labelledby="core-distinction">
